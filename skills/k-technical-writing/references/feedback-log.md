@@ -17,13 +17,21 @@
 비밀값, 사람 이름, 회사 내부 정보(호스트 이름, IP, 이슈 키, 저장소 경로, 내부 리소스 이름)는 일반 표현으로 변경
 -->
 
+### FB-20261214-01
+- 날짜: 2026-12-14
+- 출처: 세션 피드백
+- 원문: 구역 제목 `정해진 것`, `정해지지 않은 것`, `아직 열려 있는 결정`
+- 수정본: `확정안`, `결정 필요`
+- 사용자 말: "when you try to write headings for a particular section, AI agents always try to write categories like "What is done", "What's not done", "What is left", "What was deliberately left out", etc. When those categories are translated into Korean, it sounds extremely awkward: 정해진 것, 정해지지 않은 것, 아직 열려 있는 결정, etc. The direct translation makes the whole text extremely awkward and gives it the feeling of AI slop. If you really want to use the words "what's done, what's not done," we usually say “확정안” “결정 필요”. I'm not asking you to use these words verbatim. It really varies based on the tone of the entire writing. However, I'm just trying to explain the gist."
+- 도출 규칙: LR-025
+
 ### FB-20261129-01
 - 날짜: 2026-11-29
 - 출처: 세션 피드백
 - 원문: 최근 적재된 테이블 / 마지막 적재 / 이번 주에 적재된 테이블을 알려 주세요
 - 수정본: 없음. 에이전트 수정안은 최근 갱신된 테이블 / 마지막 갱신 / 이번 주에 갱신된 테이블을 알려 주세요
 - 사용자 말: "stop using the word \"적재\""
-- 도출 규칙: LR-025
+- 도출 규칙: LR-026
 
 ### FB-20261128-06
 - 날짜: 2026-11-28
