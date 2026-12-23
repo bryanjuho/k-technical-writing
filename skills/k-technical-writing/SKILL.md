@@ -4,7 +4,7 @@ description: Write, edit, or review Korean technical text (docs, READMEs, runboo
 license: MIT
 metadata:
   author: bryanjuho
-  version: "1.2.1"
+  version: "1.2.2"
 ---
 
 # 한국어 기술 문서
@@ -55,5 +55,6 @@ metadata:
 | 개인, 플러그인 또는 패키지 설치 | `~/.config/k-technical-writing/` |
 
 - `~/.claude/`, `~/.codex/`, `~/.pi/`, `~/.agents/` 아래 클론은 플러그인 설치로 취급
+- 스킬 디렉터리가 심볼릭 링크이면 `realpath`로 확인한 실제 경로 기준으로 판단. 실제 경로가 위 디렉터리 밖의 클론이면 직접 클론으로 취급
 - 학습 규칙이 쌓이면 style.md로 이동(직접 클론만). 이동 시 `metadata.version`, `.claude-plugin/`, `.codex-plugin/`, `package.json`의 `version` 변경
 - `scripts/harvest_feedback.py --since YYYY-MM-DD --ai-pattern '<정규식>'`: 에이전트가 쓴 줄을 사람이 고친 사례를 git 이력에서 수집. 사용자 요청 시에만 실행
